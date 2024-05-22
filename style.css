@@ -1,0 +1,692 @@
+
+
+
+/* STYLE FOR SCROLL BAR */
+/* width */
+::-webkit-scrollbar {
+    width: 7px;
+  }
+  .div{
+    
+  }
+  /* Track */
+  ::-webkit-scrollbar-track {
+    background: #121212;
+  }
+  
+  /* Handle */
+  ::-webkit-scrollbar-thumb {
+    background: #ecebeb;
+  }
+  
+  /* Handle on hover */
+  ::-webkit-scrollbar-thumb:hover {
+    background: #ecebeb;
+  }
+  /* FINISH */
+
+  html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+
+
+*{
+    padding: 0  ;
+    margin: 0;   
+}
+.body{
+    background-color: aquamarine;
+    padding: 0;
+    margin: 0;
+}
+.container{
+    
+    background-color: black;
+    /* max-height: max-content; */
+
+    height: 100vh;
+    width: 100vw;
+}
+.hamburger{
+ display: none;
+}
+
+.body{
+    background-color: black;
+}
+.left{
+ width: 23vw;
+ height: 100vh;
+ display: flex;
+ flex-direction: column;
+ gap: 5px;
+ height: 100%;
+ margin-top: 3px;
+    
+}
+.right{
+    padding: 0;
+    margin-left: 5px;
+width: 77vw;
+height: 100%;
+overflow-x: hidden;
+
+    /* border-radius: 20px; */
+}
+.home{
+    border-radius: 16px;
+    padding: 25px;
+}
+.library {
+    border-radius: 16px;
+    padding: 12px;
+    gap: 15px;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+}
+.home ul li {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    text-decoration: none;
+    color: white;
+    width: 23px;
+    list-style: none;
+    padding: 10px;
+}
+
+.gradient{
+    background-image: linear-gradient(0deg, rgba(148, 0, 156, 0.473), rgb(0, 8, 100), rgba(0, 0, 0, 0.932));
+}
+
+.bg-black{
+    background-color: black;
+    color: white;
+}
+.invert{
+    filter: invert(1);
+}
+.bg-grey{
+    background-color: #121212;
+
+}
+
+.lib-n-button img {
+width: 23px;
+}
+.lib-n-button{
+    width: 270px;
+    gap: 9px;
+
+    display: flex;
+    align-items: center;
+}
+
+.lib-button button {
+    width: 20px;
+    height: 20px;
+    font-size: 19px;
+    font-weight: bolder;
+    border-radius: 55px;
+}
+.li-1{
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    line-height: 33px;
+
+}
+.li-1 button{
+    padding: 5px;
+    border-radius: 24px;
+    width: 117px;
+    height: 30px;
+}
+ .lib-main  h3 {
+    font-size: 17px;
+    font-weight: bolder;
+ }
+
+.li-2{
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    line-height: 33px;
+
+}
+.li-2 button{
+    padding: 5px;
+    border-radius: 24px;
+    width: 117px;
+    height: 30px;
+}
+.li-main{
+    font-size: 15px;
+    font-size: 15px;
+    gap: 3px;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-top: 17px;
+    height: 135px;
+    overflow-y: scroll;
+    overflow-x: hidden;
+}
+.li-main p {
+    font-size: 12.5px;
+}
+.link-items{
+    margin-left: 2px;
+    margin-right: 3px;
+    font-size: 13px;
+}
+
+
+.links-container {
+    display: flex;
+    /* overflow: visible; */
+    margin: 3px;
+    padding: 8px;
+    gap: 6px;
+    justify-content: flex-start;
+    align-items: flex-start;
+    height: 75px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-content: stretch;
+}
+
+.language button{
+    padding: 5px;
+    border-radius: 24px;
+    width: 117px;
+    height: 30px;
+}
+.nav{
+    display: flex;
+    width: inherit;
+    position: sticky;
+    /* height: 7px; */
+    height: 47px;
+    width: 75.6vw;
+    margin-left: 1px;
+margin-top: 9px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    /* align-content: space-between;
+    justify-content: space-between;
+    align-items: stretch; */
+justify-content: space-between;
+align-items: center;
+align-content: space-between;
+
+}
+
+
+.nav .pg-button button {
+    padding: 0;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+}
+    .pg-button button img {
+        width: auto;
+        height: 21px;
+    
+    }
+
+.nav .entry button {
+       /* display: flex; */
+       height: 40px;
+       width: fit-content;
+    flex-direction: row;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.singer-card{
+    padding: 3px;
+    margin: 3px;
+    height: 14rem;
+    width: 11rem;
+    border-radius: 16px;
+    background: #64646454;
+    box-shadow:  10px 10px 7px #bb4343,
+                 
+}
+.singer-collection{
+    border-radius: 33px;
+    box-shadow: #46004a 0px 7px 20px 11px;
+    padding: 4px;
+    display: flex;
+    /* flex-direction: column; */
+    flex-wrap: nowrap;
+    align-content: center;
+    justify-content: space-evenly;
+    gap: 2px;
+
+}
+.photo{
+    width: 175px;
+    height: 173px;
+    background-color: #252525;
+    border-radius: 93%;
+
+}
+.play-button img {
+    /* position: relative; */
+    z-index: 22;
+    width: 38px;
+    height: auto;
+    border-radius: 50%;
+    
+    /* bottom: 53px;
+    left: 131px; */
+
+}
+
+.play-button {
+    position: relative;
+    z-index: 1;
+    width: 43px;
+    height: 44px;
+    bottom: 37px;
+    left: 131px;
+    border-radius: 77px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+}
+/* 
+.song-card{
+    padding: 3px;
+    margin: 3px;
+    height: 12rem;
+    width: 9.4rem;
+    border-radius: 14px;
+    background: #252525;
+    /* box-shadow:  10px 10px 7px #050404;
+    border :1px solid rgb(67, 8, 85); 
+}
+
+
+.Sphoto {
+    
+    display: flex;
+    width: 141px;
+    height: 131px;
+    background-color: #ffffff;
+    border-radius: 7%;
+    flex-direction: column;
+    
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+    margin-left: 4px;
+    margin-top: 2px;
+}
+.Sphoto img{
+    width: inherit;
+    height: inherit;
+    border-radius: 9px;
+}
+*/
+.Splay-button {
+    /* position: relative; */
+    z-index: 1;
+    width: 35px;
+    height: 35px;
+    bottom: 35px;
+    left: 111px;
+    border-radius: 77px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.Splay-button img {
+    z-index: 22;
+    width: 34px;
+    height: auto;
+    border-radius: 50%;
+    
+   
+    
+} 
+
+
+.right-footer {
+    display: flex;
+    gap: 53px;
+    padding: 37px;
+    justify-content: space-evenly;
+}
+.more-links ul a li {
+    text-decoration: none;
+    color: white;
+    list-style: none;
+    font-size: 13px;
+    margin-top: 20px;
+}
+.more-links ul a  {
+    text-decoration: none;
+}
+
+
+.conti-with  button {
+    padding: 0;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+}
+    .conti-with button img {
+        width: auto;
+        height: 21px;
+    
+    }
+.conti_with{
+    gap: 16px;
+    display: flex;
+
+}
+.lib-button button {
+    width: 32px;
+    height: 32px;
+    background-color: #252525;
+    border-radius: 50%;
+    justify-content: space-evenly;
+    display: flex;
+    align-items: center;
+}
+.lib-button button img {
+    width: 22px;
+    height: auto;
+}
+
+
+.body li {
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+h3{
+    font-family: "Sedan", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.heading h1 {
+    margin-left: 23px;
+    font-family: "Sedan", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+/* .singer-card .photo img */
+
+
+
+
+
+
+/* EFFECTS BY CHAT GPT */
+
+/* Add hover effects to buttons */
+.button:hover,
+.li-1 button:hover,
+.li-2 button:hover,
+.language button:hover {
+    background-color: #ff4444; /* Light red background color on hover */
+    color: #ffffff; /* White text color on hover */
+    border: 1px solid #ff4444; /* Light red border on hover */
+    transition: all 0.1s ease; /* Smooth transition */
+}
+
+/* Add hover effects to links */
+a:hover {
+    color: #ff6600; /* Orange color on hover */
+    text-decoration: underline; /* Underline on hover */
+}
+
+/* Add hover effects to singer cards */
+.singer-card:hover {
+    transform: scale(1.05); /* Scale up on hover */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3); /* Light shadow on hover */
+    transition: transform 0.1s ease, box-shadow 0.3s ease; /* Smooth transition */
+}
+.song-card:hover {
+    transform: scale(1.05); /* Scale up on hover */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3); /* Light shadow on hover */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth transition */
+}
+
+/* Add color altering effects to text */
+.whiter {
+    transition: color 0.3s ease; /* Smooth color transition */
+}
+.whiter:hover {
+    color: #ffcc00; /* Yellow color on hover */
+}
+
+/* Add hover effects to nav buttons */
+.nav button {
+    background-color: transparent; /* Transparent background */
+    color: #ffffff; /* White text color */
+    border: none; /* Remove button border */
+    padding: 10px 20px; /* Padding */
+    cursor: pointer; /* Cursor pointer */
+    transition: all 0.3s ease; /* Smooth transition */
+}
+
+.nav button:hover {
+    background-color: #333333; /* Darker background color on hover */
+    color: #ff4444; /* Light red text color on hover */
+    border-radius: 5px; /* Rounded corners on hover */
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.2); /* Light shadow on hover */
+}
+
+
+/* Add hover effects to social media buttons */
+.conti-with button:hover {
+    transform: translateY(-3px); /* Move up on hover */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3); /* Light shadow on hover */
+}
+
+/* Add hover effects to play button */
+.play-button:hover img {
+    transform: scale(1.1); /* Scale up on hover */
+    transition: transform 0.3s ease; /* Smooth transition */
+}
+.Splay-button:hover img {
+    transform: scale(1.1); /* Scale up on hover */
+    transition: transform 0.3s ease; /* Smooth transition */
+}
+
+
+
+/* Add hover effect to .more-links ul a li */
+.more-links ul a li:hover {
+    color: #ff4444; /* Change text color on hover */
+    transition: color 0.3s ease; /* Smooth color transition */
+}
+
+/* Add hover effect to .link-items */
+.link-items:hover {
+    color: #ff4444; /* Change text color on hover */
+    transition: color 0.3s ease; /* Smooth color transition */
+}
+/* Add glowing border hover effect on .play-button:hover img */
+.play-button:hover img {
+    box-shadow: 0 0 5px #26fafa, 0 0 15px #26fafa, 0 0 25px #26fafa; /* Glowing border effect */
+    transition: box-shadow 0.5s ease; /* Smooth transition */
+
+}
+.Splay-button:hover img {
+    box-shadow: 0 0 5px #26fafa, 0 0 15px #26fafa, 0 0 25px #26fafa; /* Glowing border effect */
+    transition: box-shadow 0.5s ease; /* Smooth transition */
+
+}
+
+
+
+
+
+/* Styles for .lib-button button */
+.lib-button button {
+    background-color: #ff4444; /* Red background color */
+    color: #ffffff; /* White text color */
+    border: none; /* Remove border */
+    /* padding: 12px 24px; Padding */
+    border-radius: 30px; /* Rounded corners */
+    font-size: 16px; /* Font size */
+    font-weight: bold; /* Bold text */
+    cursor: pointer; /* Cursor pointer */
+    transition: all 0.3s ease; /* Smooth transition */
+    outline: none; /* Remove outline */
+    box-shadow: 0 0 10px rgba(255, 68, 68, 0.5); /* Initial shadow */
+}
+
+/* Add glow effect on hover */
+.lib-button button:hover {
+    animation: glow 1s ease infinite alternate; /* Glow animation on hover */
+}
+
+/* Glow animation */
+@keyframes glow {
+    0% {
+        box-shadow: 0 0 10px rgba(255, 68, 68, 0.5); /* Initial shadow */
+    }
+    100% {
+        box-shadow: 0 0 20px rgba(255, 68, 68, 0.7), 0 0 40px rgba(255, 68, 68, 0.5), 0 0 60px rgba(255, 68, 68, 0.3); /* Glowing effect */
+    }
+}
+
+
+
+.singer-card .photo img{
+    height: inherit;
+    width: fit-content;
+    object-fit: cover;
+    border-radius: 15px;
+} 
+
+
+.right{
+    position: relative;
+}
+
+.playbar{
+    position: absolute;
+bottom: 0;
+background-color: rgb(92, 63, 92);
+width: 100%;
+padding: 9px;
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 6px;
+
+}
+
+.playbar img{
+    width: 38px;
+    height: auto;
+}
+
+
+@media only screen and (max-device-width : 399px){
+
+    .container{
+       display: flex;
+       flex-direction: column;
+    }
+    .left{
+       width: 100%;
+       height: fit-content;
+       display: flex;
+       flex-direction: column;
+       gap: 5px;
+       height: fit-content;
+       margin-top: 3px;
+          
+      }
+      .home{
+       width:inherit;
+       display: flex;
+       flex-direction: row;
+       border-radius: 16px;
+       padding: 20px;
+       height: 21px;
+   }
+   .home ul {
+       display: flex;
+       width: auto;
+       gap: 49px;
+       align-items: center;
+   }
+   .hamburger{
+     display: flex;
+      height: 25px;
+      width: 25px;
+      margin: 32px;
+      border: 1px solid white;
+   }
+   .library{
+       display: none;
+   }
+   .lib-n-button {
+    margin-left: 19px;
+    padding-bottom: 13px;
+}
+   .li-main {
+      
+       font-size: 13px;
+       
+       margin-top: -3px;
+       height: 172px;
+       width: 301px;
+      
+       margin-left: 9px;
+   }
+   
+   
+   .right{
+       width: inherit;
+   }
+   .nav{
+       width: inherit;
+       height: 33px;
+   }
+   .nav .entry{
+       display: none;
+      
+   }
+   .singer-collection {
+       height: fit-content;
+       width: 391px;
+       display: flex;
+       gap: 1px;
+       flex-wrap: wrap;
+       justify-content: flex-start;
+       align-items: center;
+   }
+   .right-footer {
+       display: flex;
+       flex-wrap: wrap;
+       font-size: 19px;
+   }
+   
+
+   
+       }
